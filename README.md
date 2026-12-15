@@ -4,15 +4,15 @@
 
 Five MATLAB projects cover parameter estimation, image processing and digital communication.
 
-## Projects
+## Computer assignments
 
-| Project | What it does | Key skills |
+| Assignment | Focus | Materials |
 | --- | --- | --- |
-| [CA1 · Estimation and audio](CA1/) | Fit a quadratic response, estimate pulse delay in noise and vary audio playback speed. | Least squares, Cross-correlation |
-| [CA2 · Visual recognition](CA2/) | Recognize characters in images and find rotated or scaled chips on a circuit board. | Segmentation, Template matching |
-| [CA3 · Image coding and infrared video](CA3/) | Embed text in grayscale images, test a reversible pixel transform and track motion in infrared footage. | Bit manipulation, Image reconstruction |
-| [CA4 · Amplitude coding and classification](CA4/) | Measure recovery under increasing noise and compare a linear classifier on training and validation data. | Amplitude modulation, Correlation decoding |
-| [CA5 · Fourier analysis and frequency coding](CA5/) | Recover text from tones and compare two symbol rates over repeated noisy trials. | FFT analysis, Frequency resolution |
+| [CA1 · Estimation and audio](CA1/) | Fit a quadratic response, estimate pulse delay in noise and vary audio playback speed. | [Assignment](CA1/Assignment.pdf) · [Report](CA1/Report.pdf) |
+| [CA2 · Visual recognition](CA2/) | Recognize characters in images and find rotated or scaled chips on a circuit board. | [Assignment](CA2/Assignment.pdf) · [Report](CA2/Report.pdf) |
+| [CA3 · Image coding and infrared video](CA3/) | Embed text in grayscale images, test a reversible pixel transform and track motion in infrared footage. | [Assignment](CA3/Assignment.pdf) · [Report](CA3/Report.pdf) |
+| [CA4 · Amplitude coding and classification](CA4/) | Measure recovery under increasing noise and compare a linear classifier on training and validation data. | [Assignment](CA4/Assignment.pdf) · [Report](CA4/Report.pdf) |
+| [CA5 · Fourier analysis and frequency coding](CA5/) | Recover text from tones and compare two symbol rates over repeated noisy trials. | [Assignment](CA5/Assignment.pdf) · [Report](CA5/Report.pdf) |
 
 ## Where to start
 

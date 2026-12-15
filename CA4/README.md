@@ -4,6 +4,8 @@
 
 Measure recovery under increasing noise and compare a linear classifier on training and validation data.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf)
+
 **Skills practiced**  
 Amplitude modulation · Correlation decoding · Noise analysis · SVM validation
 
@@ -22,3 +24,5 @@ Q8
 ## Separate classification exercise
 
 From [Part 2](Part2/), run `Q1` to load the training and validation tables and open Classification Learner. Train a linear SVM using the six predictors and `label` as the response. Export the model to the workspace as `TrainedModel`. Run `Q3` and `Q4` in that session to compare training and held-out accuracy using the same prediction function.
+
+The [saved Classification Learner session](Part2/ClassificationLearnerSession.mat) accompanies the training and validation data.

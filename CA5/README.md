@@ -4,6 +4,8 @@
 
 [Part 1](Part1/) compares the spectra of separated and closely spaced tones. Run `Q0`, `Q1` and `Q2` to inspect frequency resolution, magnitude and phase.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf)
+
 **Skills practiced**  
 FFT analysis · Frequency resolution · Frequency-shift keying · Monte Carlo simulation
 

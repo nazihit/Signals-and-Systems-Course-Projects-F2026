@@ -4,6 +4,8 @@
 
 The project uses segmentation and correlation to recognize characters, then extends the approach to moving vehicles and electronic components.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf)
+
 **Skills practiced**  
 Segmentation · Template matching · Multi-scale search · Video tracking
 
@@ -22,4 +24,6 @@ Set MATLAB's current folder to [Part 5](Part5/), run `p5` and choose `test/IC.pn
 | [Part 3](Part3/) | `maketrainset2`, `p3` | Full vehicle photograph |
 | [Part 4](Part4/) | `maketrainset2`, `p4` | Traffic video |
 
-The training scripts build local MAT files from the included glyphs. The video script tracks vehicles, picks crops from each track and combines character readings across frames. Use your own permitted inputs for these four parts. The original identifiable plate photos and traffic footage are excluded.
+The training scripts build local MAT files from the included glyphs. The video script tracks vehicles, picks crops from each track and combines character readings across frames.
+
+The examples include [Latin characters](Part1/tests/), a [Persian plate](Part2/test/), [vehicle photographs](Part3/tests/) and the [traffic clip](Part4/test/test.mp4). Compare the [annotated video](Part4/tracked_video.mp4) with the [recorded readings](Part4/cars_result.txt).

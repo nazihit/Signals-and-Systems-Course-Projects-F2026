@@ -4,6 +4,8 @@
 
 The exercises move from array operations and plotting to fitting a measured response, estimating a time delay and changing audio playback speed.
 
+[Assignment](Assignment.pdf) · [Report](Report.pdf)
+
 **Skills practiced**  
 Least squares · Cross-correlation · Noise simulation · Audio sampling
 
@@ -21,4 +23,4 @@ p2_4_test
 
 - [Part 1](Part1/) covers scalar, vector and matrix operations and plotting.
 - [Part 3](Part3/p3.m) estimates a pulse delay from the correlation peak and plots range error and success rate as noise increases.
-- [Part 4](Part4/p4.m) reads `voice.wav`, writes `x.wav` and plays the samples at different speeds. Supply a mono WAV file of your own. The original voice recording is excluded.
+- [Part 4](Part4/p4.m) reads `voice.wav`, writes `x.wav` and plays the samples at different speeds. Compare the [source recording](Part4/voice.wav) with the [saved result](Part4/x.wav).
